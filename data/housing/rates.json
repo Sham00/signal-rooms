@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:59:41Z",
+  "last_updated": "2026-12-16T21:33:05Z",
   "mortgage_30y": {
     "rate": 7.23,
     "date": "2026-12-10",
@@ -8,8 +8,8 @@
     "change_52w": 1.01
   },
   "treasury_10y": {
-    "rate": 4.86,
-    "date": "2026-12-14",
+    "rate": 4.84,
+    "date": "2026-12-15",
     "change_1d": -0.02
   },
   "spread": {
