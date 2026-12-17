@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-17T15:30:03Z",
+  "last_updated": "2026-12-17T20:09:28Z",
   "mortgage_30y": {
-    "rate": 7.23,
-    "date": "2026-12-10",
-    "change_1w": 0.02,
-    "change_4w": 0.12,
-    "change_52w": 1.01
+    "rate": 7.15,
+    "date": "2026-12-17",
+    "change_1w": -0.08,
+    "change_4w": -0.13,
+    "change_52w": 0.94
   },
   "treasury_10y": {
     "rate": 4.84,
@@ -13,17 +13,17 @@
     "change_1d": -0.02
   },
   "spread": {
-    "current": 2.3,
-    "avg_1y": 2.029,
-    "vs_avg": 0.271
+    "current": 2.29,
+    "avg_1y": 2.033,
+    "vs_avg": 0.257
   },
   "affordability": {
     "home_price_est": 393300,
     "down_pct": 20,
     "loan_amount": 314640,
-    "monthly_payment": 2142.13,
-    "rate_used": 7.23,
-    "note": "Est. P&I on $314,640 @ 7.23%",
+    "monthly_payment": 2125.1,
+    "rate_used": 7.15,
+    "note": "Est. P&I on $314,640 @ 7.15%",
     "mspus_date": "2026-07-01"
   }
 }
