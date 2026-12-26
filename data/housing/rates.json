@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T21:45:04Z",
+  "last_updated": "2026-12-26T01:55:02Z",
   "mortgage_30y": {
     "rate": 7.21,
     "date": "2026-12-24",
@@ -14,8 +14,8 @@
   },
   "spread": {
     "current": 2.19,
-    "avg_1y": 2.032,
-    "vs_avg": 0.158
+    "avg_1y": 2.03,
+    "vs_avg": 0.16
   },
   "affordability": {
     "home_price_est": 393300,
